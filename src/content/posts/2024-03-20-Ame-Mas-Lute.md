@@ -38,22 +38,3 @@ cinema… e ainda sim temos várias coisas para fazer.
 Creio que ao seu lado tudo posso. Ainda assim, se me pedir, eu faço uma loucura por ti.
 Me sinto completo ao seu lado, e mesmo que tenha suas dificuldades, saiba que eu estarei ao seu
 lado. Independente do que aconteça, “eu vou te amar como um idiota ama”.
-
-Ainda sim… eu não desisto. Se cheguei até aqui foi pra saber se tudo isso vale apena.
-Apesar de com minhas dores, raivas, principalmente minhas incertezas… antes sozinho! Agora que
-tenho alguém ao meu lado que não vou mesmo desistir tão fácil. Tudo bem, cada um tem seus
-medos suas angústias, mas no fim é sempre um jeito diferente de se entender no final.
-
-Aprendi ao longo do tempo a me valorizar, foi difícil, leva um tempo e ainda estou tentando
-me entender. Mas é um processo que de vez em quando vale a pena saber pelo que se está lutando.
-
-Hoje sei que, com alguém do meu lado a vida se torna mais leve, torna tudo mais fácil por mais
-difícil que seja. Agora tenho pelo que continuar acreditando, agora consigo planejar coisas ao lado
-dessa pessoa. Mesmo nos seus momentos mais difíceis, eu digo que “vai ficar tudo bem”, mesmo
-não sabendo como (e isso me assusta).
-
-Hoje tento ter um lado curioso de ver as coisas. Mesmo tendo minhas angústias, eu entendo
-hoje que o caminho é depressivo. E não vejo um outro jeito de avaliar ele. Porém, acredito que, se
-não for pra correr o risco de perder tudo e mesmo assim, sair por cima, nem vale a pena. Porque no
-fim eu sempre acho hilário toda a situação sabendo que podemos conseguir chegar lá, que pode dar
-certo!
