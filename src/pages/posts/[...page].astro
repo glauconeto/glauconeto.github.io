@@ -1,0 +1,51 @@
+---
+import type { GetStaticPaths, Page } from "astro";
+
+import PageHeader from "../../components/PageHeader.astro";
+import Pagination from "../../components/Pagination.astro";
+import PostCard from "../../components/PostCard.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { BLOG } from "../../config";
+import { getPublishedPosts, type Post } from "../../utils/posts";
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getPublishedPosts();
+  return paginate(posts, { pageSize: BLOG.postsPerPage });
+}) satisfies GetStaticPaths;
+
+interface Props {
+  page: Page<Post>;
+}
+
+const { page } = Astro.props;
+
+const title = page.currentPage > 1 ? `Textos, página ${page.currentPage}` : "Textos";
+---
+
+<BaseLayout
+  title={title}
+  description="Todos os textos, do mais novo ao mais antigo."
+>
+  <div class="wrap">
+    <PageHeader
+      title="Textos"
+      lede={`${page.total} textos, do mais novo ao mais antigo.`}
+    />
+
+    <div class="post-list">
+      {page.data.map((post) => <PostCard post={post} />)}
+    </div>
+
+    <Pagination page={page} label="Textos" />
+  </div>
+</BaseLayout>
+
+<style>
+  .post-list {
+    margin-top: var(--space-4);
+  }
+
+  .post-list :global(.post-card:last-child) {
+    border-bottom: none;
+  }
+</style>

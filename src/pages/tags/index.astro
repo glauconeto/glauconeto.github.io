@@ -1,0 +1,87 @@
+---
+import PageHeader from "../../components/PageHeader.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { collectTags, getPublishedPosts } from "../../utils/posts";
+
+const posts = await getPublishedPosts();
+const tags = collectTags(posts);
+
+const pad = (n: number) => String(n).padStart(2, "0");
+---
+
+<BaseLayout
+  title="Tags"
+  description="Todos os assuntos do blog, com o número de textos em cada um."
+>
+  <div class="wrap">
+    <PageHeader
+      title="Tags"
+      lede={`${tags.length} assuntos em ${posts.length} textos.`}
+    />
+
+    {
+      tags.length > 0 ? (
+        <ul class="tag-grid rule-grid">
+          {tags.map((tag, index) => (
+            <li>
+              <a class="tag-cell" href={`/tags/${tag.slug}/`}>
+                <span class="tag-cell__no label">{pad(index + 1)}</span>
+                <span class="tag-cell__name">{tag.name}</span>
+                <span class="tag-cell__count label">
+                  {tag.count} {tag.count === 1 ? "texto" : "textos"}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="tag-grid__empty lede">Nenhuma tag ainda.</p>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .tag-grid {
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    margin-top: var(--space-12);
+    padding: 0;
+    list-style: none;
+    /* Each cell draws its own hairline, so a short last row leaves the page
+       showing instead of a filled block. */
+    background: none;
+    border: 0;
+  }
+
+  .tag-grid > li {
+    box-shadow: 0 0 0 var(--rule-width) var(--color-rule);
+  }
+
+  .tag-cell {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-height: 9rem;
+    padding: var(--space-6);
+    text-decoration: none;
+    transition: background var(--duration-fast) var(--ease-out);
+  }
+
+  .tag-cell:hover {
+    background: var(--color-bg-subtle);
+    color: inherit;
+  }
+
+  .tag-cell__name {
+    margin-top: auto;
+    font-size: var(--text-lg);
+  }
+
+  .tag-cell:hover .tag-cell__name {
+    color: var(--color-accent);
+  }
+
+  .tag-grid__empty {
+    margin-top: var(--space-12);
+  }
+</style>

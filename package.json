@@ -1,0 +1,31 @@
+{
+  "name": "glauconeto.github.io",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "importar": "node scripts/importar.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/sitemap": "^3.7.3",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.1.6",
+    "satori": "^0.66.1",
+    "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "mammoth": "^1.0.0",
+    "turndown": "^7.0.0",
+    "typescript": "^6.0.3",
+    "unpdf": "^1.0.0"
+  }
+}
